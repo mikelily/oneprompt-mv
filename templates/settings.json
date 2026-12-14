@@ -1,0 +1,33 @@
+{
+  "mode": "quick",
+  "extras": [],
+  "language": "zh-TW",
+  "level": "director",
+  "look": "S01",
+  "aspect": "16:9",
+  "fps": 24,
+  "resolution": "1920x1080",
+  "styles": [
+    "A",
+    "B",
+    "C"
+  ],
+  "pick": "auto",
+  "pronunciation": "context",
+  "pause_after": [],
+  "logo": null,
+  "max_song_requests": 3,
+  "extra_spend": 0,
+  "on_limit": "checkpoint",
+  "image_retries": 2,
+  "scene_reference": "auto",
+  "animation": "per_shot",
+  "experiment": false,
+  "download": {
+    "format": "wav",
+    "policy": "ask",
+    "account": null,
+    "max_credits_per_project": 1,
+    "allow_purchase": false
+  }
+}
